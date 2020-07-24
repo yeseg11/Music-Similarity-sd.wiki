@@ -2,6 +2,8 @@
 
 * First Degree: 
 
+   * [Documents](https://github.com/yeseg11/Music-Similarity-sd/wiki/Documents)
+
    * Pre-project:
 
      * [Project Inception](https://github.com/yeseg11/Music-Similarity-sd/wiki/Project-Inception)
