@@ -31,3 +31,8 @@
     * [User Manual(WEB)](https://github.com/avicohen89/Music-Similarity/wiki/User-Manual(WEB))
     * [Developers Manual](https://github.com/avicohen89/Music-Similarity/wiki/Developers-Manual)
 
+* First Degree: 
+
+  * Manuals:
+    * [User Manual(WEB)](https://github.com/yeseg11/Music-Similarity-sd/wiki/User-Manual(WEB))
+    * [Developers Manual](https://github.com/yeseg11/Music-Similarity-sd/wiki/Developers-Manual)
