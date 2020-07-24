@@ -36,7 +36,8 @@
 * Master's degree: 
   * Reports:
 
-    * [proposal](https://github.com/yeseg11/Music-Similarity-sd/blob/master/docs/proposal.pdf)
+    * [Proposal](https://github.com/yeseg11/Music-Similarity-sd/docs/Master's degree/Master's degree - Proposal.pdf)
+    * [Proposal - Presentation](https://github.com/yeseg11/Music-Similarity-sd/docs/Master's degree/Master's degree - Proposal - Presentation.pptx)
 
   * Manuals:
     * [User Manual(WEB)](https://github.com/yeseg11/Music-Similarity-sd/wiki/User-Manual(WEB))
