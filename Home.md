@@ -2,7 +2,7 @@ Welcome to the Music-Similarity-sd wiki!
 
 In this wiki you will be able to view all files regarding our final project at the Software Engineering program in JCE if you have any questions please contact us by e-mail, which is available at our user profile in Github
 
-<img src="https://github.com/yeseg11/Music-Similarity-sd//blob/master/pic/music-colour-splash.jpg" height="300" width="400">
+<img src="https://github.com/yeseg11/Music-Similarity-sd/blob/master/pic/music-colour-splash.jpg" height="300" width="400">
 
 [Project repository](https://github.com/yeseg11/Music-Similarity-sd/) - code management
 
