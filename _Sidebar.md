@@ -31,7 +31,7 @@
     * [User Manual(WEB)](https://github.com/avicohen89/Music-Similarity/wiki/User-Manual(WEB))
     * [Developers Manual](https://github.com/avicohen89/Music-Similarity/wiki/Developers-Manual)
 
-* First Degree: 
+* Master's degree: 
 
   * Manuals:
     * [User Manual(WEB)](https://github.com/yeseg11/Music-Similarity-sd/wiki/User-Manual(WEB))
