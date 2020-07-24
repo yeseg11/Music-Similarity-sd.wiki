@@ -34,6 +34,9 @@
     * [Developers Manual](https://github.com/yeseg11/Music-Similarity-sd/wiki/Developers-Manual)
 
 * Master's degree: 
+  * Reports:
+
+    * [proposal](https://github.com/yeseg11/Music-Similarity-sd/blob/master/docs/proposal.pdf)
 
   * Manuals:
     * [User Manual(WEB)](https://github.com/yeseg11/Music-Similarity-sd/wiki/User-Manual(WEB))
