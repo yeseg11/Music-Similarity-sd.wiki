@@ -43,3 +43,12 @@
   * Manuals:
     * [User Manual(WEB)](https://github.com/yeseg11/Music-Similarity-sd/wiki/User-Manual(WEB))
     * [Developers Manual](https://github.com/yeseg11/Music-Similarity-sd/wiki/Developers-Manual)
+
+
+* First Degree 2020-2021: 
+
+  * [Documents](https://github.com/yeseg11/Music-Similarity-sd/wiki/Docs-Liran)
+  * Reports:
+    * [Proposal](https://github.com/yeseg11/Music-Similarity-sd/blob/develop/docs/Docs_Liran/proposal.pdf)
+    * [Alpha](https://github.com/yeseg11/Music-Similarity-sd/blob/develop/docs/Docs_Liran/alpha_report.pdf)
+    * [Beta](https://github.com/yeseg11/Music-Similarity-sd/blob/develop/docs/Docs_Liran/beta%20report.pdf)
